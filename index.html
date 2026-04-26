@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trekon Digital Academy | Cybersecurity & Offshore Tech</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #00ff41; --bg: #0a0a0a; --card-bg: #161616; --text: #e0e0e0; }
+        body { background-color: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; margin: 0; line-height: 1.6; }
+        header { background: linear-gradient(180deg, #111 0%, #0a0a0a 100%); padding: 60px 20px; text-align: center; border-bottom: 1px solid #333; }
+        .logo { font-family: 'JetBrains Mono', monospace; color: var(--primary); font-size: 2.5rem; font-weight: bold; margin: 0; }
+        .status-bar { display: inline-block; background: #1a1a1a; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; color: var(--primary); margin-top: 10px; border: 1px solid var(--primary); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .card { background: var(--card-bg); border: 1px solid #333; border-radius: 8px; padding: 20px; transition: 0.3s; }
+        .card:hover { border-color: var(--primary); transform: translateY(-5px); }
+        .card h3 { color: var(--primary); font-family: 'JetBrains Mono', monospace; }
+        .price-tag { font-size: 1.5rem; font-weight: bold; margin: 15px 0; color: #fff; }
+        .btn-buy { background: var(--primary); color: #000; border: none; padding: 12px; width: 100%; border-radius: 4px; font-weight: bold; cursor: pointer; text-transform: uppercase; }
+        footer { text-align: center; padding: 40px; color: #666; font-size: 0.8rem; border-top: 1px solid #333; }
+    </style>
+</head>
+<body>
+<header>
+    <p class="logo">TREKON_ACADEMY</p>
+    <div class="status-bar">● GLOBAL SERVER ACTIVE - LATAM</div>
+    <p style="color: #888;">Elite training in Offensive Security and Blockchain Infrastructure.</p>
+</header>
+<div class="container">
+    <div class="grid">
+        <div class="card">
+            <h3>Pentesting Mobile Pro</h3>
+            <p>Análise de vulnerabilidades em apps Android e iOS.</p>
+            <div class="price-tag">R$ 497,90</div>
+            <button class="btn-buy">Matricular Agora</button>
+        </div>
+        <div class="card">
+            <h3>Termux Mastery</h3>
+            <p>Transforme seu smartphone em uma estação Linux completa.</p>
+            <div class="price-tag">R$ 97,00</div>
+            <button class="btn-buy">Matricular Agora</button>
+        </div>
+        <div class="card">
+            <h3>Blockchain Dev</h3>
+            <p>Smart Contracts e integração de gateways Web3.</p>
+            <div class="price-tag">R$ 147,50</div>
+            <button class="btn-buy">Matricular Agora</button>
+        </div>
+    </div>
+</div>
+<footer>
+    <p>Trekon Tech Solutions © 2026. Todos os direitos reservados.<br>Suporte: trekon.academy.suporte@gmail.com</p>
+</footer>
+</body>
+</html>
